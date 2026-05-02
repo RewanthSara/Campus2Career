@@ -1,0 +1,4 @@
+com.campus2career.test.app-androidTest-0 /Users/saiteja/Desktop/C2c/android/app/build/generated/res/resValues/androidTest/debug
+com.campus2career.test.app-mergeDebugAndroidTestResources-1 /Users/saiteja/Desktop/C2c/android/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.campus2career.test.app-mergeDebugAndroidTestResources-2 /Users/saiteja/Desktop/C2c/android/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.campus2career.test.app-debugAndroidTest-3 /Users/saiteja/Desktop/C2c/android/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

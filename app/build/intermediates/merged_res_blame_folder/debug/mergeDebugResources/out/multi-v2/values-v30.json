@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.campus2career.app-mergeDebugResources-67:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/Users/saiteja/.gradle/caches/8.9/transforms/ad84b92e032a31735faa3df2ed2f4e13/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,4 @@
+-keep,allowobfuscation,allowshrinking class com.campus2career.ui.viewmodel.AuthViewModel
+-keep,allowobfuscation,allowshrinking class com.campus2career.ui.viewmodel.AuthViewModel
+-keep,allowobfuscation,allowshrinking class com.campus2career.ui.viewmodel.ChatViewModel
+-keep,allowobfuscation,allowshrinking class com.campus2career.ui.viewmodel.ChatViewModel

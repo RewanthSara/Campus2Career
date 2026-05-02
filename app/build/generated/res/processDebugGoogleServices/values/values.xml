@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">640078886270-qd4c6docekm80f6gfslf0s2mok97e1q7.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">640078886270</string>
+    <string name="google_api_key" translatable="false">AIzaSyBCd_v7WCHzshC6pcKXHdfYobYK4NRowRg</string>
+    <string name="google_app_id" translatable="false">1:640078886270:android:91858693a9a0f9c007af2f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBCd_v7WCHzshC6pcKXHdfYobYK4NRowRg</string>
+    <string name="google_storage_bucket" translatable="false">campus2careeer-7d6cd.firebasestorage.app</string>
+    <string name="project_id" translatable="false">campus2careeer-7d6cd</string>
+</resources>

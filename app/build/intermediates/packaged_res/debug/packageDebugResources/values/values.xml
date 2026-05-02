@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+1PYlyoGdmRmFjOyshD0/UcBY/EV/fhR0VAaFIFbkNN95sl3sZKHGFf0u6F/bvGE2UhMsvBEM5jCXOZgrj7P9J6y0rINXx20Kf4cfMblH2w2Geh3mZLxANkkX3YCjmt8Z45GlFVBV0FBUQGOB4or+yal5jnLWuEIGpv3sVJ4y7aqOcxDERDw6kICh4+BpZkGO4JBUhqTzBP10JkKMFlb7BlvBwT2b50Mw0E965GqynJvMluJAaHuHd1tNLTHXxmDkdFm+woS0gF7MmlAn3GJnfczSXnE0BxDCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+1PYlyoGdmRmFjOyshD0/UcBY/EV/fhR0VAaFIFbkNN95sl3sZKHGFf0u6F/bvGE2UhMsvBEM5jCXOZgrj7P9J6y0rINXx20Kf4cfMblH2w2Geh3mZLxANkkX3YCjmt8Z45GlFVBV0FBUQGOB4or+yal5jnLWuEIGpv3sVJ4y7aqOcxDERDw6kICh4+BpZkGO4JBUhqTzBP10JkKMFlb7BlvBwT2b50Mw0E965GqynJvMluJAaHuHd1tNLTHXxmDkdFm+woS0gF7MmlAn3GJnfczSXnE0BxA==
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiLDmpHpDsz2WCbdxgxRczfey5YZnTJ4VZbH0xqWVW/8lGmPav5xVwnIiJS6HXk+BVKZF+JcWjAsb/GEuq/eFdpuzSqeYTcfi6idkyugwfYwXFU1+5fZKUaRKYCwkkFQVfcAs1fXA5V+++FGfvjJ/CvTFJNqJRChgQOMUMBs2+0jFHlvfbC3qRHK0fos8cKJKaWwrl0TL3HfZXMaJoF2xb1qFyaigs2SL7pQ22AhwidLgk3vqxyD+UzCc70cVsvvkMC0CAwEAAaOBnDCBmTAdBgNVHQ4EFgQUhMae6RL8sFVSI0j4gRkJWUmClCswagYDVR0jBGMwYYAUhMae6RL8sFVSI0j4gRkJWUmClCuhKKQmMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZIIJAMLgh0ZkSjCNMAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnhMBCAMk06E/bLsosgd3BQHY4MZn71IT4poSTI7UoVCjNz87ePnRy/nIbKcEThJfto0+cNVR2OzKNkBuKnJ3ROhUUCyqqluVlMIDTyasRH0VnDvvDnb8M0Wa9A0g/EzD4BLn8ieg/pcYstdBi+HGzm/MiEXei0FXP+KVBcfaxN4A6cRqqI7VDh2Aulk3VCkPErvLJVW+NNv6tNSbHOGFkaEaLKOuC40yi7glKPCYjUsIFXx6/j6bg7TbEJ6w/eVeFotqFWPIYEWC9h5vHdZjJLn5Fc0HpmjSPghR+S0NOGE/RcFJlU9NzL1IHiTpavPxmWeU2RpcKfp2BWNQ4=
+        </item>
+    </string-array>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="app_description">The bridge between academic excellence and professional success.</string>
+    <string name="app_name">Campus2Career</string>
+    <string name="app_tagline">Your Career Curator</string>
+    <string name="applied">Applied</string>
+    <string name="browse_internships">Browse Internships</string>
+    <string name="cancel">Cancel</string>
+    <string name="curating_future">Curating the future of work.</string>
+    <string name="default_web_client_id" translatable="false">640078886270-qd4c6docekm80f6gfslf0s2mok97e1q7.apps.googleusercontent.com</string>
+    <string name="delete">Delete</string>
+    <string name="email_label">Email Address</string>
+    <string name="email_placeholder">student@university.edu</string>
+    <string name="error">Something went wrong</string>
+    <string name="explore_internships">Explore Internships</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="gcm_defaultSenderId" translatable="false">640078886270</string>
+    <string name="get_started">Get Started Free</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+    <string name="good_morning">Good morning</string>
+    <string name="google">Google</string>
+    <string name="google_api_key" translatable="false">AIzaSyBCd_v7WCHzshC6pcKXHdfYobYK4NRowRg</string>
+    <string name="google_app_id" translatable="false">1:640078886270:android:91858693a9a0f9c007af2f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBCd_v7WCHzshC6pcKXHdfYobYK4NRowRg</string>
+    <string name="google_storage_bucket" translatable="false">campus2careeer-7d6cd.firebasestorage.app</string>
+    <string name="help">Help Center</string>
+    <string name="hero_badge">AI-Powered Career Growth</string>
+    <string name="hero_title_1">From</string>
+    <string name="hero_title_2">to</string>
+    <string name="hero_title_3">— Simplified</string>
+    <string name="hero_title_campus">Campus</string>
+    <string name="hero_title_career">Career</string>
+    <string name="interviewing">Interviewing</string>
+    <string name="linkedin">LinkedIn</string>
+    <string name="loading">Loading…</string>
+    <string name="login">Sign In</string>
+    <string name="logout">Sign Out</string>
+    <string name="messages">Messages</string>
+    <string name="nav_ai_tools">AI Tools</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_applicants">Applicants</string>
+    <string name="nav_applications">Applications</string>
+    <string name="nav_approvals">Approvals</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_internships">Internships</string>
+    <string name="nav_manage">Manage</string>
+    <string name="nav_post">Post</string>
+    <string name="nav_skill_lab">Skill Lab</string>
+    <string name="nav_students">Students</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="notifications">Notifications</string>
+    <string name="offers">Offers</string>
+    <string name="or_continue_with">Or continue with</string>
+    <string name="password_label">Password</string>
+    <string name="pending_assignments">Pending Assignments</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="profile">Profile</string>
+    <string name="project_id" translatable="false">campus2careeer-7d6cd</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="recommended_internships">Recommended Internships</string>
+    <string name="retry">Retry</string>
+    <string name="role_company">Company</string>
+    <string name="role_faculty">Faculty</string>
+    <string name="role_student">Student</string>
+    <string name="save">Save</string>
+    <string name="search">Search</string>
+    <string name="select_role">Choose Your Role</string>
+    <string name="settings">Settings</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="signing_up">Creating account…</string>
+    <string name="signup">Join the Network</string>
+    <string name="submit">Submit</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="view_all">View All</string>
+    <string name="view_details">View Details</string>
+    <style name="Theme.Campus2Career" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

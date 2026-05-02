@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    android:tint="#FFFFFF">
+    <!-- Graduation cap / School icon centered in adaptive icon safe zone -->
+    <group
+        android:translateX="30"
+        android:translateY="30">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M24,4.5L0.5,16L8,19.89L8,31.89L24,40.5L40,31.89L40,19.89L43.5,18.02L47.5,16L24,4.5ZM38,16L24,23.5L10,16L24,8.5L38,16ZM36,29.89L24,36.5L12,29.89L12,22.06L24,28.5L36,22.06L36,29.89Z"/>
+    </group>
+</vector>

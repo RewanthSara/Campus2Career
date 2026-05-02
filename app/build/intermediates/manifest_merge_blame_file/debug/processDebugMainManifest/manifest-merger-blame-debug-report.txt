@@ -1,0 +1,389 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.campus2career"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:5:5-67
+11-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:6:5-79
+12-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.CAMERA" />
+13-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:7:5-65
+13-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:7:22-62
+14    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+14-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:8:5-71
+14-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:8:22-68
+15    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+15-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:9:5-80
+15-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:9:22-77
+16
+17    <uses-feature
+17-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:11:5-85
+18        android:name="android.hardware.camera"
+18-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:11:19-57
+19        android:required="false" />
+19-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:11:58-82
+20    <uses-feature
+20-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:12:5-95
+21        android:name="android.hardware.camera.autofocus"
+21-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:12:19-67
+22        android:required="false" />
+22-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:12:68-92
+23
+24    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+24-->[com.google.android.recaptcha:recaptcha:18.5.1] /Users/saiteja/.gradle/caches/8.9/transforms/ee195d1a7701d6f4228b77d8a2f39b22/transformed/recaptcha-18.5.1/AndroidManifest.xml:9:5-98
+24-->[com.google.android.recaptcha:recaptcha:18.5.1] /Users/saiteja/.gradle/caches/8.9/transforms/ee195d1a7701d6f4228b77d8a2f39b22/transformed/recaptcha-18.5.1/AndroidManifest.xml:9:22-95
+25
+26    <permission
+26-->[androidx.core:core:1.15.0] /Users/saiteja/.gradle/caches/8.9/transforms/00c2cb917f47671f1a9dc974bf8598da/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+27        android:name="com.campus2career.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+27-->[androidx.core:core:1.15.0] /Users/saiteja/.gradle/caches/8.9/transforms/00c2cb917f47671f1a9dc974bf8598da/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+28        android:protectionLevel="signature" />
+28-->[androidx.core:core:1.15.0] /Users/saiteja/.gradle/caches/8.9/transforms/00c2cb917f47671f1a9dc974bf8598da/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+29
+30    <uses-permission android:name="com.campus2career.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+30-->[androidx.core:core:1.15.0] /Users/saiteja/.gradle/caches/8.9/transforms/00c2cb917f47671f1a9dc974bf8598da/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+30-->[androidx.core:core:1.15.0] /Users/saiteja/.gradle/caches/8.9/transforms/00c2cb917f47671f1a9dc974bf8598da/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+31
+32    <application
+32-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:14:5-34:19
+33        android:name="com.campus2career.Campus2CareerApp"
+33-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:15:9-41
+34        android:allowBackup="true"
+34-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:16:9-35
+35        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+35-->[androidx.core:core:1.15.0] /Users/saiteja/.gradle/caches/8.9/transforms/00c2cb917f47671f1a9dc974bf8598da/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+36        android:debuggable="true"
+37        android:extractNativeLibs="false"
+38        android:icon="@mipmap/ic_launcher"
+38-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:17:9-43
+39        android:label="@string/app_name"
+39-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:19:9-41
+40        android:roundIcon="@mipmap/ic_launcher_round"
+40-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:18:9-54
+41        android:supportsRtl="true"
+41-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:20:9-35
+42        android:testOnly="true"
+43        android:theme="@style/Theme.Campus2Career" >
+43-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:21:9-51
+44        <activity
+44-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:24:9-33:20
+45            android:name="com.campus2career.MainActivity"
+45-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:25:13-41
+46            android:exported="true"
+46-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:26:13-36
+47            android:theme="@style/Theme.Campus2Career"
+47-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:27:13-55
+48            android:windowSoftInputMode="adjustResize" >
+48-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:28:13-55
+49            <intent-filter>
+49-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:29:13-32:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:30:17-69
+50-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:30:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:31:17-77
+52-->/Users/saiteja/Desktop/C2c/android/app/src/main/AndroidManifest.xml:31:27-74
+53            </intent-filter>
+54        </activity>
+55        <activity
+55-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:29:9-46:20
+56            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+56-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:30:13-80
+57            android:excludeFromRecents="true"
+57-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:31:13-46
+58            android:exported="true"
+58-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:32:13-36
+59            android:launchMode="singleTask"
+59-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:33:13-44
+60            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+60-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:34:13-72
+61            <intent-filter>
+61-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:35:13-45:29
+62                <action android:name="android.intent.action.VIEW" />
+62-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:36:17-69
+62-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:36:25-66
+63
+64                <category android:name="android.intent.category.DEFAULT" />
+64-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:38:17-76
+64-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:38:27-73
+65                <category android:name="android.intent.category.BROWSABLE" />
+65-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:39:17-78
+65-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:39:27-75
+66
+67                <data
+67-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:41:17-44:51
+68                    android:host="firebase.auth"
+68-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:42:21-49
+69                    android:path="/"
+69-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:43:21-37
+70                    android:scheme="genericidp" />
+70-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:44:21-48
+71            </intent-filter>
+72        </activity>
+73        <activity
+73-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:47:9-64:20
+74            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+74-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:48:13-79
+75            android:excludeFromRecents="true"
+75-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:49:13-46
+76            android:exported="true"
+76-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:50:13-36
+77            android:launchMode="singleTask"
+77-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:51:13-44
+78            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+78-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:52:13-72
+79            <intent-filter>
+79-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:53:13-63:29
+80                <action android:name="android.intent.action.VIEW" />
+80-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:36:17-69
+80-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:36:25-66
+81
+82                <category android:name="android.intent.category.DEFAULT" />
+82-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:38:17-76
+82-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:38:27-73
+83                <category android:name="android.intent.category.BROWSABLE" />
+83-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:39:17-78
+83-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:39:27-75
+84
+85                <data
+85-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:41:17-44:51
+86                    android:host="firebase.auth"
+86-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:42:21-49
+87                    android:path="/"
+87-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:43:21-37
+88                    android:scheme="recaptcha" />
+88-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:44:21-48
+89            </intent-filter>
+90        </activity>
+91
+92        <service
+92-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:66:9-72:19
+93            android:name="com.google.firebase.components.ComponentDiscoveryService"
+93-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:67:13-84
+94            android:directBootAware="true"
+94-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+95            android:exported="false" >
+95-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:68:13-37
+96            <meta-data
+96-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:69:13-71:85
+97                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+97-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:70:17-109
+98                android:value="com.google.firebase.components.ComponentRegistrar" />
+98-->[com.google.firebase:firebase-auth:23.1.0] /Users/saiteja/.gradle/caches/8.9/transforms/720028cbaccb75cee1c3a27a114fd2bc/transformed/firebase-auth-23.1.0/AndroidManifest.xml:71:17-82
+99            <meta-data
+99-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/abc1ca229eb7b9c0cbde1c5a99a0239f/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+100                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+100-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/abc1ca229eb7b9c0cbde1c5a99a0239f/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+101                android:value="com.google.firebase.components.ComponentRegistrar" />
+101-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/abc1ca229eb7b9c0cbde1c5a99a0239f/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+102            <meta-data
+102-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+103                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+103-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+104                android:value="com.google.firebase.components.ComponentRegistrar" />
+104-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+105        </service>
+106        <service
+106-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+107            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+107-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+108            android:enabled="true"
+108-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+109            android:exported="false" >
+109-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+110            <meta-data
+110-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+111                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+111-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+112                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+112-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+113        </service>
+114
+115        <activity
+115-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+116            android:name="androidx.credentials.playservices.HiddenActivity"
+116-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+117            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+117-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+118            android:enabled="true"
+118-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+119            android:exported="false"
+119-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+120            android:fitsSystemWindows="true"
+120-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+121            android:theme="@style/Theme.Hidden" >
+121-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/saiteja/.gradle/caches/8.9/transforms/509a6e6f834415b96dc4f43ba2682df8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+122        </activity>
+123        <activity
+123-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:23:9-27:75
+124            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+124-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:24:13-93
+125            android:excludeFromRecents="true"
+125-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:25:13-46
+126            android:exported="false"
+126-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:26:13-37
+127            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+127-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:27:13-72
+128        <!--
+129            Service handling Google Sign-In user revocation. For apps that do not integrate with
+130            Google Sign-In, this service will never be started.
+131        -->
+132        <service
+132-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:33:9-37:51
+133            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+133-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:34:13-89
+134            android:exported="true"
+134-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:35:13-36
+135            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+135-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:36:13-107
+136            android:visibleToInstantApps="true" />
+136-->[com.google.android.gms:play-services-auth:21.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/8e8c63ed134687162d5fd92186a83352/transformed/play-services-auth-21.3.0/AndroidManifest.xml:37:13-48
+137
+138        <activity
+138-->[com.google.android.gms:play-services-base:18.5.0] /Users/saiteja/.gradle/caches/8.9/transforms/c2bf5c3ecbd05dbe87a1ba0467408d25/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+139            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+139-->[com.google.android.gms:play-services-base:18.5.0] /Users/saiteja/.gradle/caches/8.9/transforms/c2bf5c3ecbd05dbe87a1ba0467408d25/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+140            android:exported="false"
+140-->[com.google.android.gms:play-services-base:18.5.0] /Users/saiteja/.gradle/caches/8.9/transforms/c2bf5c3ecbd05dbe87a1ba0467408d25/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+141            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+141-->[com.google.android.gms:play-services-base:18.5.0] /Users/saiteja/.gradle/caches/8.9/transforms/c2bf5c3ecbd05dbe87a1ba0467408d25/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+142
+143        <provider
+143-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+144            android:name="com.google.firebase.provider.FirebaseInitProvider"
+144-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+145            android:authorities="com.campus2career.firebaseinitprovider"
+145-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+146            android:directBootAware="true"
+146-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+147            android:exported="false"
+147-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+148            android:initOrder="100" />
+148-->[com.google.firebase:firebase-common:21.0.0] /Users/saiteja/.gradle/caches/8.9/transforms/fc73d6c9921141b84894152b579686e1/transformed/firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+149
+150        <activity
+150-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/saiteja/.gradle/caches/8.9/transforms/c258d349509ada3a4d5cbb0b5cecae3c/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+151            android:name="androidx.compose.ui.tooling.PreviewActivity"
+151-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/saiteja/.gradle/caches/8.9/transforms/c258d349509ada3a4d5cbb0b5cecae3c/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+152            android:exported="true" />
+152-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/saiteja/.gradle/caches/8.9/transforms/c258d349509ada3a4d5cbb0b5cecae3c/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+153
+154        <provider
+154-->[androidx.emoji2:emoji2:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/02eeecf3422ccb5a7afebe885fae8007/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+155            android:name="androidx.startup.InitializationProvider"
+155-->[androidx.emoji2:emoji2:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/02eeecf3422ccb5a7afebe885fae8007/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+156            android:authorities="com.campus2career.androidx-startup"
+156-->[androidx.emoji2:emoji2:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/02eeecf3422ccb5a7afebe885fae8007/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+157            android:exported="false" >
+157-->[androidx.emoji2:emoji2:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/02eeecf3422ccb5a7afebe885fae8007/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+158            <meta-data
+158-->[androidx.emoji2:emoji2:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/02eeecf3422ccb5a7afebe885fae8007/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+159                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+159-->[androidx.emoji2:emoji2:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/02eeecf3422ccb5a7afebe885fae8007/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+160                android:value="androidx.startup" />
+160-->[androidx.emoji2:emoji2:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/02eeecf3422ccb5a7afebe885fae8007/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+161            <meta-data
+161-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/bad779cf390d98405d20999c5481c37f/transformed/storage-kt-debug/AndroidManifest.xml:14:13-16:52
+162                android:name="io.github.jan.supabase.storage.SupabaseInitializer"
+162-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/bad779cf390d98405d20999c5481c37f/transformed/storage-kt-debug/AndroidManifest.xml:15:17-82
+163                android:value="androidx.startup" />
+163-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/bad779cf390d98405d20999c5481c37f/transformed/storage-kt-debug/AndroidManifest.xml:16:17-49
+164            <meta-data
+164-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/2c15c5a0491775c0d51101012e73972a/transformed/auth-kt-debug/AndroidManifest.xml:14:13-16:52
+165                android:name="io.github.jan.supabase.auth.SupabaseInitializer"
+165-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/2c15c5a0491775c0d51101012e73972a/transformed/auth-kt-debug/AndroidManifest.xml:15:17-79
+166                android:value="androidx.startup" />
+166-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/2c15c5a0491775c0d51101012e73972a/transformed/auth-kt-debug/AndroidManifest.xml:16:17-49
+167            <meta-data
+167-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/saiteja/.gradle/caches/8.9/transforms/c0e8858529bf9979b5cccd2fd9a34ce5/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+168                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+168-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/saiteja/.gradle/caches/8.9/transforms/c0e8858529bf9979b5cccd2fd9a34ce5/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+169                android:value="androidx.startup" />
+169-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/saiteja/.gradle/caches/8.9/transforms/c0e8858529bf9979b5cccd2fd9a34ce5/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+170            <meta-data
+170-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+171                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+171-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+172                android:value="androidx.startup" />
+172-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+173            <meta-data
+173-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/9c19adab461a2b2d5ae35be168156b7a/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:29:13-31:52
+174                android:name="com.russhwolf.settings.SettingsInitializer"
+174-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/9c19adab461a2b2d5ae35be168156b7a/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:30:17-74
+175                android:value="androidx.startup" />
+175-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /Users/saiteja/.gradle/caches/8.9/transforms/9c19adab461a2b2d5ae35be168156b7a/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:31:17-49
+176        </provider>
+177
+178        <meta-data
+178-->[com.google.android.gms:play-services-basement:18.4.0] /Users/saiteja/.gradle/caches/8.9/transforms/1d84cf164fbcb9c1f3b04037ed52789f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+179            android:name="com.google.android.gms.version"
+179-->[com.google.android.gms:play-services-basement:18.4.0] /Users/saiteja/.gradle/caches/8.9/transforms/1d84cf164fbcb9c1f3b04037ed52789f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+180            android:value="@integer/google_play_services_version" />
+180-->[com.google.android.gms:play-services-basement:18.4.0] /Users/saiteja/.gradle/caches/8.9/transforms/1d84cf164fbcb9c1f3b04037ed52789f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+181
+182        <activity
+182-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/saiteja/.gradle/caches/8.9/transforms/0d86371ff560861ef646381e64f1e9da/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:23:9-25:39
+183            android:name="androidx.activity.ComponentActivity"
+183-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/saiteja/.gradle/caches/8.9/transforms/0d86371ff560861ef646381e64f1e9da/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:24:13-63
+184            android:exported="true" />
+184-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/saiteja/.gradle/caches/8.9/transforms/0d86371ff560861ef646381e64f1e9da/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:25:13-36
+185
+186        <receiver
+186-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+187            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+187-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+188            android:directBootAware="false"
+188-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+189            android:enabled="true"
+189-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+190            android:exported="true"
+190-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+191            android:permission="android.permission.DUMP" >
+191-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+192            <intent-filter>
+192-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+193                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+193-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+193-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+194            </intent-filter>
+195            <intent-filter>
+195-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+196                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+196-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+196-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+197            </intent-filter>
+198            <intent-filter>
+198-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+199                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+199-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+199-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+200            </intent-filter>
+201            <intent-filter>
+201-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+202                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+202-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+202-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/saiteja/.gradle/caches/8.9/transforms/1b292e307fa7367a84d28d716efac98d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+203            </intent-filter>
+204        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+205        <activity
+205-->[com.google.android.play:core-common:2.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/5c0a51b4f37618bcb4a3f9bd33209372/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+206            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+206-->[com.google.android.play:core-common:2.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/5c0a51b4f37618bcb4a3f9bd33209372/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93
+207            android:exported="false"
+207-->[com.google.android.play:core-common:2.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/5c0a51b4f37618bcb4a3f9bd33209372/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+208            android:stateNotNeeded="true"
+208-->[com.google.android.play:core-common:2.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/5c0a51b4f37618bcb4a3f9bd33209372/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+209            android:theme="@style/Theme.PlayCore.Transparent" />
+209-->[com.google.android.play:core-common:2.0.3] /Users/saiteja/.gradle/caches/8.9/transforms/5c0a51b4f37618bcb4a3f9bd33209372/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+210    </application>
+211
+212</manifest>
